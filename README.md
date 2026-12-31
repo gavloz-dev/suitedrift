@@ -23,10 +23,7 @@ own worktree and saved results stay untouched.
 
 [![SuiteDrift demo preview](docs/preview.png)](docs/preview.png)
 
-**Watch the video.** Sign in with repository access and open the latest
-successful run on [GitHub Actions](https://github.com/youssef-ali-elfar/suitedrift/actions/workflows/test.yml?query=branch%3Amain+is%3Asuccess).
-Under **Artifacts**, download `suitedrift-launch-preview`. Extract the ZIP
-and play `demo.mp4` or open `index.html` for the interactive preview.
+[Watch the demo](https://youssef-ali-elfar.github.io/suitedrift/#video) · [Download Beta 3](https://github.com/youssef-ali-elfar/suitedrift/releases/tag/v0.9.0b3) · [MIT license](LICENSE)
 [View the page source](site/index.html).
 
 [Quick start](#try-it) · [Dashboard](#see-every-suite-at-once) · [Test suggestions](#which-tests-should-i-run-first) · [GitHub Actions](#github-actions) · [MCP](#optional-mcp-integration)
@@ -273,3 +270,10 @@ Symlinks and submodules are unsupported. Keep independent CI checks enabled.
 
 See [Contributing](CONTRIBUTING.md) for bug reports and proposed changes.
 Use the [security policy](SECURITY.md) to report a vulnerability privately.
+
+## Contact
+
+**Youssef Elfar** - Creator of SuiteDrift
+
+- GitHub [@youssef-ali-elfar](https://github.com/youssef-ali-elfar)
+- Email [elfaryoussef915@gmail.com](mailto:elfaryoussef915@gmail.com)
